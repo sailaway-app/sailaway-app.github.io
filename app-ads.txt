@@ -1,4 +1,5 @@
 google.com, pub-7235129385080364, DIRECT, f08c47fec0942fa0
+google.com, pub-1565341298780406, DIRECT, f08c47fec0942fa0
 
 # Unity Ads (AdMob mediation bidding) - copied from Unity Monetization dashboard 2026-10-21
 adwmg.com, 159512, RESELLER, c9688a22012618e7
